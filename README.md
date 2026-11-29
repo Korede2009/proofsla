@@ -16,6 +16,7 @@
 | **Solana JS/TS SDKs & Programs** | `@solana/web3.js` (`Connection`, `Keypair`, `PublicKey`, `SystemProgram`, `Transaction`, `TransactionInstruction`, `sendAndConfirmTransaction`), **Solana Memo Program** (`MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr`), `tweetnacl` (Solana-native Ed25519 signing/verification), `bs58`, custom PDA derivation SDK (`sdk/proofsla-client.ts`) |
 | **Live Demo URL** | https://proofsla.onrender.com/ |
 | **Demo Video (< 3 mins)** | https://youtu.be/_VevlnUByJk |
+| **Launch Thread (X / Twitter)** | https://x.com/OlamilekanSs_01/status/2127026997968990254?s=20 |
 
 ---
 
