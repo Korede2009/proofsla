@@ -11,11 +11,11 @@
 | --- | --- |
 | **Network** | Solana Devnet (`https://api.devnet.solana.com`) |
 | **Solana Program ID (Anchor / Rust)** | [`36way4DRDrjGcmJG39zYP1D3MKPgagAwjmrhKvnFjhix`](https://explorer.solana.com/address/36way4DRDrjGcmJG39zYP1D3MKPgagAwjmrhKvnFjhix?cluster=devnet) *(Verified executable on Solana Devnet)* |
-| **Demo Bond Vault Address** | `CuKzmRrPWkqXJsDqewoaG7cCvvGUQkGKF1Ro1HGGptFv` |
+| **Demo Bond Vault Address** | `A3zn3MjYLtBGxyTZR6iRXioHh72KZJMb5J5myqdCTdxd` |
 | **Solana Rust Crates** | `anchor-lang`, `anchor-spl` (SPL Token CPI transfers, PDAs, Events, Custom Errors) |
 | **Solana JS/TS SDKs & Programs** | `@solana/web3.js` (`Connection`, `Keypair`, `PublicKey`, `SystemProgram`, `Transaction`, `TransactionInstruction`, `sendAndConfirmTransaction`), **Solana Memo Program** (`MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr`), `tweetnacl` (Solana-native Ed25519 signing/verification), `bs58`, custom PDA derivation SDK (`sdk/proofsla-client.ts`) |
-| **Live Demo URL** | *(Paste your Render URL here, e.g. `https://proofsla.onrender.com`)* |
-| **Demo Video (< 3 mins)** | *(Paste your Loom / YouTube demo link here)* |
+| **Live Demo URL** | https://proofsla.onrender.com/ |
+| **Demo Video (< 3 mins)** | https://youtu.be/_VevlnUByJk |
 
 ---
 
